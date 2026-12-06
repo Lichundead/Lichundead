@@ -26,10 +26,10 @@ Software Engineering student, close to finishing my degree. I like building thin
 
 <p>
   <a href="https://github.com/Lichundead/tahona-inventario-web">
-    <img width="400" src="https://socialify.git.ci/Lichundead/tahona-inventario-web/image?description=1&language=1&name=1&owner=0&theme=Dark" alt="tahona-inventario-web" />
+    <img width="400" src="https://raw.githubusercontent.com/Lichundead/Lichundead/output/tahona-inventario-web.svg" alt="tahona-inventario-web" />
   </a>
   <a href="https://github.com/Lichundead/MathPad">
-    <img width="400" src="https://socialify.git.ci/Lichundead/MathPad/image?description=1&language=1&name=1&owner=0&theme=Dark" alt="MathPad" />
+    <img width="400" src="https://raw.githubusercontent.com/Lichundead/Lichundead/output/MathPad.svg" alt="MathPad" />
   </a>
 </p>
 

@@ -22,7 +22,8 @@ jobs:
             dist/github-snake-dark.svg?palette=github-dark
 
       # Self-hosted cards: the public stats servers keep going down
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
+      # Pinned to a commit: this step gets a token with write access
+      - uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
         env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
         with:
@@ -31,7 +32,12 @@ jobs:
           AUTO_PUSH: false
 
       # Same job as the snake: the deploy below replaces the whole output branch. sudo: snk (Docker) leaves dist/ owned by root
-      - run: sudo cp profile-summary-card-output/github_dark/*.svg dist/
+      # curl -f: if socialify is down the job fails and the last good output branch stays
+      - run: |
+          sudo cp profile-summary-card-output/github_dark/{2-most-commit-language,3-stats}.svg dist/
+          for repo in tahona-inventario-web MathPad; do
+            sudo curl -fsSL -o "dist/$repo.svg" "https://socialify.git.ci/${{ github.repository_owner }}/$repo/image?description=1&language=1&name=1&owner=0&theme=Dark"
+          done
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
