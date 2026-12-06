@@ -24,6 +24,7 @@ Software Engineering student, close to finishing my degree. I like building thin
 
 ## Proyectos · Projects
 
+<!-- Projects: also add the repo to the loop in .github/workflows/snake.yml -->
 <p>
   <a href="https://github.com/Lichundead/tahona-inventario-web">
     <img width="400" src="https://raw.githubusercontent.com/Lichundead/Lichundead/output/tahona-inventario-web.svg" alt="tahona-inventario-web" />
