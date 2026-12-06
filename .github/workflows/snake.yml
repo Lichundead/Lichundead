@@ -30,8 +30,8 @@ jobs:
           THEME: github_dark
           AUTO_PUSH: false
 
-      # Same job as the snake: the deploy below replaces the whole output branch
-      - run: cp profile-summary-card-output/github_dark/*.svg dist/
+      # Same job as the snake: the deploy below replaces the whole output branch. sudo: snk (Docker) leaves dist/ owned by root
+      - run: sudo cp profile-summary-card-output/github_dark/*.svg dist/
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
