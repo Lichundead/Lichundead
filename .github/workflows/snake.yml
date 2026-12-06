@@ -1,4 +1,4 @@
-name: Generate snake
+name: Generate snake and stats cards
 
 on:
   schedule:
@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: Platane/snk@v3
         with:
@@ -20,6 +20,18 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      # Self-hosted cards: the public stats servers keep going down
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: github_dark
+          AUTO_PUSH: false
+
+      # Same job as the snake: the deploy below replaces the whole output branch
+      - run: cp profile-summary-card-output/github_dark/*.svg dist/
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

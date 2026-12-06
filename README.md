@@ -22,17 +22,22 @@ Software Engineering student, close to finishing my degree. I like building thin
   <img src="https://skillicons.dev/icons?i=python,java,js,fastapi,spring,nodejs,react,postgres&theme=dark" alt="Python, Java, JavaScript, FastAPI, Spring Boot, Node.js, React, PostgreSQL" />
 </p>
 
-## Proyecto · Project
+## Proyectos · Projects
 
-<a href="https://github.com/Lichundead/MathPad">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Lichundead&repo=MathPad&theme=github_dark&hide_border=true" alt="MathPad" />
-</a>
+<p>
+  <a href="https://github.com/Lichundead/tahona-inventario-web">
+    <img width="400" src="https://socialify.git.ci/Lichundead/tahona-inventario-web/image?description=1&language=1&name=1&owner=0&theme=Dark" alt="tahona-inventario-web" />
+  </a>
+  <a href="https://github.com/Lichundead/MathPad">
+    <img width="400" src="https://socialify.git.ci/Lichundead/MathPad/image?description=1&language=1&name=1&owner=0&theme=Dark" alt="MathPad" />
+  </a>
+</p>
 
 ## GitHub
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lichundead&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lichundead&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://raw.githubusercontent.com/Lichundead/Lichundead/output/3-stats.svg" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/Lichundead/Lichundead/output/2-most-commit-language.svg" alt="Top languages" />
 </p>
 
 <picture>
