@@ -1,4 +1,4 @@
-<h1 align="center">Lichundead</h1>
+<h1 align="center">Sebastian Vallejo Ricaurte</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Engineering+student;Python+%C2%B7+Java+%C2%B7+JavaScript;Small+software+for+local+businesses" alt="Typing SVG" />
