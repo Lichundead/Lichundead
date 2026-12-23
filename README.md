@@ -5,6 +5,9 @@
 </p>
 
 <p align="center">
+  <a href="https://svallejo.dev">
+    <img src="https://img.shields.io/badge/svallejo.dev-A63D20?style=for-the-badge" alt="svallejo.dev" />
+  </a>
   <a href="https://www.linkedin.com/in/sebastian-vallejo-ricaurte">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
