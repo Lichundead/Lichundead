@@ -33,11 +33,12 @@ jobs:
           AUTO_PUSH: false
 
       # sudo: snk (Docker) leaves dist/ owned by root
-      # curl -f: if socialify is down the job fails and the last good output branch stays
+      # Socialify down: reuse the card already published in output, so it never blocks the rest
       - run: |
           sudo cp profile-summary-card-output/github_dark/{2-most-commit-language,3-stats}.svg dist/
           for repo in tahona-inventario-web MathPad; do
-            sudo curl -fsSL -o "dist/$repo.svg" "https://socialify.git.ci/${{ github.repository_owner }}/$repo/image?description=1&language=1&name=1&owner=0&theme=Dark"
+            sudo curl -fsSL -m 30 -o "dist/$repo.svg" "https://socialify.git.ci/${{ github.repository_owner }}/$repo/image?description=1&language=1&name=1&owner=0&theme=Dark" ||
+              sudo curl -fsSL -o "dist/$repo.svg" "https://raw.githubusercontent.com/${{ github.repository }}/output/$repo.svg"
           done
 
       - uses: actions/upload-artifact@v7
